@@ -1,6 +1,4 @@
-# Controls
-
-## Buttons
+# Buttons
 
 ### Generate Path button
 This button is used to actually generate the motion profiles from the waypoints on the field.
