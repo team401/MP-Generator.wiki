@@ -63,6 +63,8 @@ While in Velocity mode, this button will display "Path" and can be clicked to re
  
 This button cannot be pressed until a path is [generated](#generate-path-button). 
 
+![Velocity button](https://github.com/team401/MP-Generator/blob/master/img/VelocityButton.png)
+
 ***
 
 ### Mirror button
