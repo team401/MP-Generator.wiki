@@ -19,7 +19,7 @@ The file contains a list of waypoints JSON objects, starting with the first wayp
 
 ### Load Path button
 This button loads waypoint JSON files from the field_layouts directory. 
-These are automatically generated whenever a file is [saved](#generate-path-button).
+These are automatically generated whenever a file is [saved](#save-button).
 When you click on the Load Paths button a file selector dialog will open. Select your desired path from those listed.
 
 ![Load Path button](https://github.com/team401/MP-Generator/blob/master/img/LoadPathButton.png)
