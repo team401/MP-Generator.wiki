@@ -4,7 +4,7 @@ Paths are created entirely with the mouse.
 To add a waypoint to the path simply left click the point where you desire a point. A green dot will appear. When you have added two or more waypoints, the system will draw the center, left, and right wheel paths for the generated trajectory. 
 
 ## Deleting a waypoint
-To delete a waypoint from a path, simply right click and the system will remove the LAST waypoint in the path.
+To delete a waypoint from a path, simply right click on a point on the field and the system will remove the last waypoint in the path. Alternatively, mouse over a specific waypoint and right click. That specific waypoint will then be deleted. 
 
 ## Modifying waypoints
 ### Moving waypoints
